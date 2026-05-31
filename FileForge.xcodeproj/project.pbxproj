@@ -1,0 +1,473 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BEE7C9F2A83E2A1E532D1D16 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA48ABB00470CC233B74010E /* AppState.swift */; };
+		C797EC8B7959125137391A7F /* FileForgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB3FE76D68A2E7E8B079D3CB /* FileForgeApp.swift */; };
+		2E6A80331932719990E5FDA8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8D16E9F1C23C4ECA010F6A /* Models.swift */; };
+		609F4E5C52038DAAA5D52ECF /* ConversionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99DFF0756DECD9E722A353AC /* ConversionEngine.swift */; };
+		80FC045087B7B81A74A158F0 /* DocumentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869FC44B250B5C170BDEF25B /* DocumentService.swift */; };
+		C8F206E2AD00D93DD1B14DA6 /* ImageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A22CCA4DEB15EC2CEBC4D27C /* ImageService.swift */; };
+		0093646499D168A0711A0CB0 /* PDFService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17FCCC63FC54F0BB643B5A4 /* PDFService.swift */; };
+		409E62FB0850AA2B5EDC70B8 /* RecentFilesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 218A40C6C5C99809BB984FE4 /* RecentFilesManager.swift */; };
+		3CA5B1A935EE6C5F4B7FC59D /* BaseToolView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5106AE3D2A2A7041BF9425B2 /* BaseToolView.swift */; };
+		044902C44CCDD0E806C9FDD3 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6D066735FA280DB97FB5CC /* SharedComponents.swift */; };
+		2E3D8DB72456364F2F009137 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B1F9CBEFB7BE52CC96D14BF /* ContentView.swift */; };
+		F44077C07CBADD5390A28224 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB8B78C60389FDB5A19439C /* DashboardView.swift */; };
+		19FB0A81866FA1B146C07D02 /* DocumentConvertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AAE197DA14B3D09F3A9789 /* DocumentConvertView.swift */; };
+		39D9A5EBF371042F94F34E61 /* ImageToolViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03366C85C239B5F539A8EF46 /* ImageToolViews.swift */; };
+		EE7669330600CB06AD60E2C8 /* PDFMergeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7989331FCB7FB2914173A3 /* PDFMergeView.swift */; };
+		4171CF645A7774DD35C558B4 /* PDFSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1FA55B6E5603C25958F68A9 /* PDFSplitView.swift */; };
+		88DFEC7EBA84B48720E81B62 /* PDFToolViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 927FE5362EC5AEA509D0DA1B /* PDFToolViews.swift */; };
+		3BFE6FBE219608708A770D17 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8519ED0F271DEC2A5A7E857 /* SettingsView.swift */; };
+		95F893ABF8DE2704294E63B9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9788A1872451B15183194D45 /* Assets.xcassets */; };
+		D41AB6FC42C678CBD854049C /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B61BFC59B1D49ED7380B5EB /* Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		67921BA991E985B2A97454A8 /* FileForge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FileForge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA48ABB00470CC233B74010E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		FB3FE76D68A2E7E8B079D3CB /* FileForgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileForgeApp.swift; sourceTree = "<group>"; };
+		3B8D16E9F1C23C4ECA010F6A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		99DFF0756DECD9E722A353AC /* ConversionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEngine.swift; sourceTree = "<group>"; };
+		869FC44B250B5C170BDEF25B /* DocumentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentService.swift; sourceTree = "<group>"; };
+		A22CCA4DEB15EC2CEBC4D27C /* ImageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageService.swift; sourceTree = "<group>"; };
+		A17FCCC63FC54F0BB643B5A4 /* PDFService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFService.swift; sourceTree = "<group>"; };
+		218A40C6C5C99809BB984FE4 /* RecentFilesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentFilesManager.swift; sourceTree = "<group>"; };
+		5106AE3D2A2A7041BF9425B2 /* BaseToolView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseToolView.swift; sourceTree = "<group>"; };
+		9E6D066735FA280DB97FB5CC /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		9B1F9CBEFB7BE52CC96D14BF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8EB8B78C60389FDB5A19439C /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		58AAE197DA14B3D09F3A9789 /* DocumentConvertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentConvertView.swift; sourceTree = "<group>"; };
+		03366C85C239B5F539A8EF46 /* ImageToolViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageToolViews.swift; sourceTree = "<group>"; };
+		6A7989331FCB7FB2914173A3 /* PDFMergeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFMergeView.swift; sourceTree = "<group>"; };
+		D1FA55B6E5603C25958F68A9 /* PDFSplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFSplitView.swift; sourceTree = "<group>"; };
+		927FE5362EC5AEA509D0DA1B /* PDFToolViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFToolViews.swift; sourceTree = "<group>"; };
+		A8519ED0F271DEC2A5A7E857 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9788A1872451B15183194D45 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B61BFC59B1D49ED7380B5EB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		766EABB7A3DDDF0C5BE37856 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				DE887AFA1B06F58F1D00543A /* FileForge */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				67921BA991E985B2A97454A8 /* FileForge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE887AFA1B06F58F1D00543A /* FileForge */ = {
+			isa = PBXGroup;
+			children = (
+				77C037C483DC6B00C463C5F9 /* App */,
+				BC8E6A5FDB0FEE50AF1B10E7 /* Models */,
+				FA1196890D421541891D17B1 /* Services */,
+				F867080DDDCAA8CC74A91BE2 /* Views */,
+				9788A1872451B15183194D45 /* Assets.xcassets */,
+				3B61BFC59B1D49ED7380B5EB /* Info.plist */,
+			);
+			path = FileForge;
+			sourceTree = "<group>";
+		};
+		77C037C483DC6B00C463C5F9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EA48ABB00470CC233B74010E /* AppState.swift */,
+				FB3FE76D68A2E7E8B079D3CB /* FileForgeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BC8E6A5FDB0FEE50AF1B10E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3B8D16E9F1C23C4ECA010F6A /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FA1196890D421541891D17B1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				99DFF0756DECD9E722A353AC /* ConversionEngine.swift */,
+				869FC44B250B5C170BDEF25B /* DocumentService.swift */,
+				A22CCA4DEB15EC2CEBC4D27C /* ImageService.swift */,
+				A17FCCC63FC54F0BB643B5A4 /* PDFService.swift */,
+				218A40C6C5C99809BB984FE4 /* RecentFilesManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F867080DDDCAA8CC74A91BE2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9B1F9CBEFB7BE52CC96D14BF /* ContentView.swift */,
+				7ED8C70510190B876F51EFCA /* Components */,
+				E161DB045FADEB8F85E0E676 /* Dashboard */,
+				6DDCF5578B49E38EC1DD9783 /* Documents */,
+				01FB8BD0097E0CD05B0174C1 /* Images */,
+				58DD00457B14EFB1D59E0757 /* PDF */,
+				87C70582996E9ED1DE66C380 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7ED8C70510190B876F51EFCA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				5106AE3D2A2A7041BF9425B2 /* BaseToolView.swift */,
+				9E6D066735FA280DB97FB5CC /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E161DB045FADEB8F85E0E676 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				8EB8B78C60389FDB5A19439C /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		6DDCF5578B49E38EC1DD9783 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				58AAE197DA14B3D09F3A9789 /* DocumentConvertView.swift */,
+			);
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		01FB8BD0097E0CD05B0174C1 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				03366C85C239B5F539A8EF46 /* ImageToolViews.swift */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		58DD00457B14EFB1D59E0757 /* PDF */ = {
+			isa = PBXGroup;
+			children = (
+				6A7989331FCB7FB2914173A3 /* PDFMergeView.swift */,
+				D1FA55B6E5603C25958F68A9 /* PDFSplitView.swift */,
+				927FE5362EC5AEA509D0DA1B /* PDFToolViews.swift */,
+			);
+			path = PDF;
+			sourceTree = "<group>";
+		};
+		87C70582996E9ED1DE66C380 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A8519ED0F271DEC2A5A7E857 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16FCDF1155BFA8B8D63144D7 /* FileForge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C377C0592C559B92F8CA329 /* Build configuration list for PBXNativeTarget "FileForge" */;
+			buildPhases = (
+				0E1EEB3C39FA70BFD3E6FEB0 /* Sources */,
+				766EABB7A3DDDF0C5BE37856 /* Frameworks */,
+				781B1EA3DCD06C2932EFB49A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FileForge;
+			productName = FileForge;
+			productReference = 67921BA991E985B2A97454A8 /* FileForge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					16FCDF1155BFA8B8D63144D7 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 2304916CBAF46E633AC86A9C /* Build configuration list for PBXProject "FileForge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16FCDF1155BFA8B8D63144D7 /* FileForge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		781B1EA3DCD06C2932EFB49A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95F893ABF8DE2704294E63B9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E1EEB3C39FA70BFD3E6FEB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEE7C9F2A83E2A1E532D1D16 /* AppState.swift in Sources */,
+				C797EC8B7959125137391A7F /* FileForgeApp.swift in Sources */,
+				2E6A80331932719990E5FDA8 /* Models.swift in Sources */,
+				609F4E5C52038DAAA5D52ECF /* ConversionEngine.swift in Sources */,
+				80FC045087B7B81A74A158F0 /* DocumentService.swift in Sources */,
+				C8F206E2AD00D93DD1B14DA6 /* ImageService.swift in Sources */,
+				0093646499D168A0711A0CB0 /* PDFService.swift in Sources */,
+				409E62FB0850AA2B5EDC70B8 /* RecentFilesManager.swift in Sources */,
+				3CA5B1A935EE6C5F4B7FC59D /* BaseToolView.swift in Sources */,
+				044902C44CCDD0E806C9FDD3 /* SharedComponents.swift in Sources */,
+				2E3D8DB72456364F2F009137 /* ContentView.swift in Sources */,
+				F44077C07CBADD5390A28224 /* DashboardView.swift in Sources */,
+				19FB0A81866FA1B146C07D02 /* DocumentConvertView.swift in Sources */,
+				39D9A5EBF371042F94F34E61 /* ImageToolViews.swift in Sources */,
+				EE7669330600CB06AD60E2C8 /* PDFMergeView.swift in Sources */,
+				4171CF645A7774DD35C558B4 /* PDFSplitView.swift in Sources */,
+				88DFEC7EBA84B48720E81B62 /* PDFToolViews.swift in Sources */,
+				3BFE6FBE219608708A770D17 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		93394EA3A50E5CA202B54646 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A46A886B2A471812C0EFAE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		276D84364ED63F3436F37B07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FileForge/FileForge.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileForge/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fileforge.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6F8BEC4FB1D61839301A9A97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FileForge/FileForge.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileForge/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fileforge.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2304916CBAF46E633AC86A9C /* Build configuration list for PBXProject "FileForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93394EA3A50E5CA202B54646 /* Debug */,
+				1A46A886B2A471812C0EFAE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C377C0592C559B92F8CA329 /* Build configuration list for PBXNativeTarget "FileForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				276D84364ED63F3436F37B07 /* Debug */,
+				6F8BEC4FB1D61839301A9A97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}
